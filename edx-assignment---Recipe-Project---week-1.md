@@ -2,7 +2,7 @@
     <head>
         <meta charset="utf-8">
     </head>
-    <body color="lightblue">
+    <body>
         <h3>Three Bean Turkey Chili Recipe</h3>
         <h4>- Makes 5 Servings -</h4>
         <p>Ingredients</p>
