@@ -1,7 +1,6 @@
 <html lang="en-us">
     <head>
         <meta charset="utf-8">
-        <title>Chili Recipe</title>
     </head>
     <body>
         <h3>Three Bean Turkey Chili Recipe</h3>
