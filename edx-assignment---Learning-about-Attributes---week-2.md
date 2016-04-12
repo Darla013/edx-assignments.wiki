@@ -1,8 +1,6 @@
-<!doctype html>
 <html lang="en-us">
     <head>
         <meta charset="utf-8">
-        <title>Week Two</title>
         <style>
             section {border: 5px darkgray solid;
                 padding-left: 15px;
