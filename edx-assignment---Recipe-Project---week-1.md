@@ -4,7 +4,7 @@
     </head>
     <body>
         <h3>Three Bean Turkey Chili Recipe</h3>
-        <h4>- Makes 5 Servings -</h4>
+        <h4>- Makes 6 Servings -</h4>
         <p>Ingredients</p>
         <ul>
             <li>1 tablespoon of olive oil</li>
